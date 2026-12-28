@@ -3,7 +3,7 @@
 **AEGISPY** est un système de prévention des intrusions réseau (IPS) développé en Python. Il surveille le trafic réseau en temps réel, analyse les paquets et détecte les comportements suspects afin de protéger le système contre certaines activités malveillantes.
 <br><br>
 
-!['image'](IMAGES/lancement.png)
+![image](IMAGES/lancement.png)
 <br><br>
 
 ## Fonctionnalités
@@ -101,7 +101,8 @@ except Full:
 * **except Full :** on leve une exception pour verifier la Queue est pleine et anoncer un packet ignore
 
 <br><br>
-!['image'](IMAGES/capture.png)<br><br>
+
+![image](IMAGES/capture.png)<br><br>
 
 ---
 
@@ -132,7 +133,7 @@ def tcp_scan(ip_src,port_dst,flags):
 
 <br><br>
 
-!['image'](IMAGES/capture2.png)<br>
+![image](IMAGES/capture2.png)<br>
         **BANISSEMENT**
 <br><br>
 
@@ -286,7 +287,7 @@ table inet aegispy_firewall{
 
 <br><br>
 
-!['image'](IMAGES/capture1.png)
+![image](IMAGES/capture1.png)
 <br><br>
 
 ---
