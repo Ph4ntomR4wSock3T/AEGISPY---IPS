@@ -40,10 +40,21 @@ Fournir une solution légère et modulaire de surveillance et de prévention des
 ## DEPENDANCES
 
 Seulement Scapy **python3 -m pip install scapy**
+
 ---
 
 **Statut :** En développement.
 <br><br>
+
+# LANCEMENT :
+```bash
+sudo mkdir -p /opt/AEGISPY
+sudo cp -r <chemin_src>/* /opt/AEGISPY
+cd /opt/AEGISPY
+sudo chmod +x install.sh
+sudo ./install.sh
+```
+
 # PRESENTATION :
 
 -  ## LOGGER 
