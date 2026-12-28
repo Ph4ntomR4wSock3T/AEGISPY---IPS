@@ -1,0 +1,21 @@
+[Unit]
+Description=AEGISPY - Network Intrusion Prevention System
+After=network.target
+
+[Service]
+Type=simple
+User=aegispy
+WorkingDirectory=/opt/AEGISPY
+ExecStart=/usr/bin/python3 /opt/AEGISPY/main.py
+
+AmbientCapabilities=CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_RAW CAP_SETUID CAP_SETGID CAP_NET_ADMIN CAP_AUDIT_WRITE
+
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+

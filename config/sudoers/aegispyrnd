@@ -1,0 +1,1 @@
+aegispy ALL=(root) NOPASSWD : /usr/sbin/nft add element inet aegispy_firewall blacklist_4 *,/usr/sbin/nft list table inet aegispy_firewall
