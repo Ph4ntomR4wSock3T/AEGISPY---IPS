@@ -1,4 +1,4 @@
-# AEGISPY  : NETWORK INTRUSION PENETRATION SYSTEM
+# AEGISPY  : NETWORK INTRUSION PREVENTION SYSTEM
 
 **AEGISPY** est un système de prévention des intrusions réseau (IPS) développé en Python. Il surveille le trafic réseau en temps réel, analyse les paquets et détecte les comportements suspects afin de protéger le système contre certaines activités malveillantes.
 <br><br>
